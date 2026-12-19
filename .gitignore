@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Environment variables & secrets
+.env
+.env.local
+*.pem
+*.key
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Files
+CREDENTIAL_GUIDE.md
+DEPLOYMENT.md
+
+# Logs
+*.log
+
+# Temporary / local artifacts
+*.tmp
+htmlcov/
+.coverage
+
+# Note: data/raw/ and models/ can be ignored or tracked depending on repo size.
+# Keeping data/processed/ out of git since it is reproducible via scripts.
+data/processed/*.csv
+data/processed/*.parquet
+data/processed/*.json

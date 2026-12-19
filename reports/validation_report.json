@@ -1,0 +1,148 @@
+{
+  "is_valid": true,
+  "row_count": 7043,
+  "column_count": 21,
+  "missing_required_columns": [],
+  "extra_columns": [],
+  "dtypes": {
+    "customerID": "object",
+    "gender": "object",
+    "SeniorCitizen": "object",
+    "Partner": "object",
+    "Dependents": "object",
+    "tenure": "int64",
+    "PhoneService": "object",
+    "MultipleLines": "object",
+    "InternetService": "object",
+    "OnlineSecurity": "object",
+    "OnlineBackup": "object",
+    "DeviceProtection": "object",
+    "TechSupport": "object",
+    "StreamingTV": "object",
+    "StreamingMovies": "object",
+    "Contract": "object",
+    "PaperlessBilling": "object",
+    "PaymentMethod": "object",
+    "MonthlyCharges": "float64",
+    "TotalCharges": "float64",
+    "Churn": "object"
+  },
+  "raw_missing_counts": {
+    "TotalCharges": 11
+  },
+  "blank_string_counts": {
+    "TotalCharges": 11
+  },
+  "invalid_numeric_counts": {},
+  "out_of_range_numeric_counts": {},
+  "total_charges_coercion_details": [
+    {
+      "customerID": "4472-LVYGI",
+      "tenure": "0",
+      "MonthlyCharges": "52.55",
+      "TotalCharges": " ",
+      "Churn": "No",
+      "original_TotalCharges": " "
+    },
+    {
+      "customerID": "3115-CZMZD",
+      "tenure": "0",
+      "MonthlyCharges": "20.25",
+      "TotalCharges": " ",
+      "Churn": "No",
+      "original_TotalCharges": " "
+    },
+    {
+      "customerID": "5709-LVOEQ",
+      "tenure": "0",
+      "MonthlyCharges": "80.85",
+      "TotalCharges": " ",
+      "Churn": "No",
+      "original_TotalCharges": " "
+    },
+    {
+      "customerID": "4367-NUYAO",
+      "tenure": "0",
+      "MonthlyCharges": "25.75",
+      "TotalCharges": " ",
+      "Churn": "No",
+      "original_TotalCharges": " "
+    },
+    {
+      "customerID": "1371-DWPAZ",
+      "tenure": "0",
+      "MonthlyCharges": "56.05",
+      "TotalCharges": " ",
+      "Churn": "No",
+      "original_TotalCharges": " "
+    },
+    {
+      "customerID": "7644-OMVMY",
+      "tenure": "0",
+      "MonthlyCharges": "19.85",
+      "TotalCharges": " ",
+      "Churn": "No",
+      "original_TotalCharges": " "
+    },
+    {
+      "customerID": "3213-VVOLG",
+      "tenure": "0",
+      "MonthlyCharges": "25.35",
+      "TotalCharges": " ",
+      "Churn": "No",
+      "original_TotalCharges": " "
+    },
+    {
+      "customerID": "2520-SGTTA",
+      "tenure": "0",
+      "MonthlyCharges": "20",
+      "TotalCharges": " ",
+      "Churn": "No",
+      "original_TotalCharges": " "
+    },
+    {
+      "customerID": "2923-ARZLG",
+      "tenure": "0",
+      "MonthlyCharges": "19.7",
+      "TotalCharges": " ",
+      "Churn": "No",
+      "original_TotalCharges": " "
+    },
+    {
+      "customerID": "4075-WKNIU",
+      "tenure": "0",
+      "MonthlyCharges": "73.35",
+      "TotalCharges": " ",
+      "Churn": "No",
+      "original_TotalCharges": " "
+    },
+    {
+      "customerID": "2775-SEFEE",
+      "tenure": "0",
+      "MonthlyCharges": "61.9",
+      "TotalCharges": " ",
+      "Churn": "No",
+      "original_TotalCharges": " "
+    }
+  ],
+  "duplicate_full_rows": 0,
+  "duplicate_customer_ids": 0,
+  "duplicate_feature_rows_excluding_id": 73,
+  "unique_customer_ids": 7043,
+  "unexpected_categories": {},
+  "invalid_target_values": [],
+  "target_distribution": {
+    "No": 5174,
+    "Yes": 1869
+  },
+  "errors": [],
+  "warnings": [
+    "Column 'TotalCharges' has 11 missing value(s) after type standardization.",
+    "Found 73 row(s) sharing identical feature values (excluding 'customerID'). Investigate for potential near-duplicate leakage across train/test splits."
+  ],
+  "transformations_applied": [
+    "Coerced 11 blank/non-numeric value(s) in 'TotalCharges' to NaN (retained all rows; imputed downstream inside the training Pipeline).",
+    "Normalized 'SeniorCitizen' to categorical string values ('0', '1') for consistent encoding."
+  ],
+  "storage_note": "Preserved NaN values in TotalCharges so imputation is performed inside the Scikit-learn Pipeline (fitted strictly on training folds)."
+}
